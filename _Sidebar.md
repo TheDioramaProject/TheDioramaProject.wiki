@@ -1,1 +1,1 @@
-[Nederlandse Wiki](https://github.com/TheDioramaProject/HetDioramaProject/home)
+[Nederlandse Wiki](https://github.com/TheDioramaProject/HetDioramaProject/wiki)
